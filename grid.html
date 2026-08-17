@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Layout com CSS Grid</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        .pagina {
+            min-height: 100vh;
+
+            display: grid;
+
+            grid-template-areas:
+                "cabecalho cabecalho"
+                "menu conteudo"
+                "rodape rodape";
+
+            grid-template-columns: 180px 1fr;
+            grid-template-rows: 80px 1fr 60px;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+            grid-area: cabecalho;
+
+            background-color: #c9e8f5;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #31586b;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* MENU */
+
+        nav {
+            grid-area: menu;
+
+            background-color: #dceff7;
+
+            padding: 25px 15px;
+        }
+
+        nav a {
+            display: block;
+
+            text-decoration: none;
+
+            color: #31586b;
+
+            padding: 12px;
+
+            margin-bottom: 8px;
+
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: #b5dceb;
+        }
+
+        /* CONTEÚDO */
+
+        main {
+            grid-area: conteudo;
+
+            padding: 30px;
+        }
+
+        main h2 {
+            color: #31586b;
+        }
+
+        /* CARDS */
+
+        .cards {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+
+            margin-top: 25px;
+        }
+
+        .card {
+            background-color: white;
+
+            padding: 25px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 2px 7px #d3e5ed;
+        }
+
+        .card h3 {
+            color: #31586b;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            grid-area: rodape;
+
+            background-color: #c9e8f5;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #31586b;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 700px) {
+
+            .pagina {
+                grid-template-areas:
+                    "cabecalho"
+                    "menu"
+                    "conteudo"
+                    "rodape";
+
+                grid-template-columns: 1fr;
+
+                grid-template-rows:
+                    80px
+                    auto
+                    1fr
+                    60px;
+            }
+
+            nav {
+                display: flex;
+
+                justify-content: center;
+
+                gap: 5px;
+            }
+
+            nav a {
+                margin-bottom: 0;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="pagina">
+
+        <header>
+            <h1>Meu Projeto</h1>
+        </header>
+
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Projetos</a>
+            <a href="#">Contato</a>
+        </nav>
+
+        <main>
+
+            <h2>Projetos</h2>
+
+            <p>
+                Este layout foi desenvolvido utilizando CSS Grid.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>HTML</h3>
+
+                    <p>
+                        Utilizado para criar a estrutura
+                        das páginas.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>CSS</h3>
+
+                    <p>
+                        Responsável pela aparência
+                        e organização do layout.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Utilizado para adicionar
+                        interações à página.
+                    </p>
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Intensivo de Front-end 05</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

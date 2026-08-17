@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulário Estilizado</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #c9e8f5;
+            padding: 25px;
+            text-align: center;
+            color: #31586b;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+
+        .formulario {
+            background-color: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px #d3e5ed;
+        }
+
+        .formulario h2 {
+            text-align: center;
+            color: #31586b;
+            margin-top: 0;
+        }
+
+        .formulario p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .campo {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            color: #31586b;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #c9dfe8;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #9ab5c0;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #76bdd5;
+            box-shadow: 0 0 5px #c9e8f5;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            background-color: #9fd3e5;
+            color: #31586b;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #76bdd5;
+            color: white;
+        }
+
+        footer {
+            background-color: #c9e8f5;
+            color: #31586b;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Estilização com CSS</h1>
+    </header>
+
+    <main>
+
+        <form class="formulario">
+
+            <h2>Entre em contato</h2>
+
+            <p>
+                Preencha os campos abaixo para enviar uma mensagem.
+            </p>
+
+            <div class="campo">
+
+                <label for="nome">Nome</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                >
+
+            </div>
+
+            <div class="campo">
+
+                <label for="email">E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                >
+
+            </div>
+
+            <div class="campo">
+
+                <label for="mensagem">Mensagem</label>
+
+                <textarea
+                    id="mensagem"
+                    placeholder="Digite sua mensagem"
+                ></textarea>
+
+            </div>
+
+            <button type="submit">
+                Enviar mensagem
+            </button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Intensivo de Front-end 05</p>
+    </footer>
+
+</body>
+</html>

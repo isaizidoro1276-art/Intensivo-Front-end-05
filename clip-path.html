@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Botões com Clip-Path</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #c9e8f5;
+            padding: 25px;
+            text-align: center;
+            color: #31586b;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main h2 {
+            color: #31586b;
+        }
+
+        main p {
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .botoes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            border: none;
+            background-color: #9fd3e5;
+            color: #31586b;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 20px 35px;
+        }
+
+        button:hover {
+            background-color: #76bdd5;
+            color: white;
+        }
+
+        .botao-circulo {
+            width: 130px;
+            height: 130px;
+            padding: 0;
+
+            clip-path: circle(50%);
+        }
+
+        .botao-triangulo {
+            width: 150px;
+            height: 130px;
+            padding: 0;
+
+            clip-path: polygon(
+                50% 0%,
+                100% 100%,
+                0% 100%
+            );
+        }
+
+        .botao-hexagono {
+            width: 160px;
+            height: 100px;
+
+            clip-path: polygon(
+                25% 0%,
+                75% 0%,
+                100% 50%,
+                75% 100%,
+                25% 100%,
+                0% 50%
+            );
+        }
+
+        footer {
+            margin-top: 60px;
+            background-color: #c9e8f5;
+            color: #31586b;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Estilização com CSS</h1>
+    </header>
+
+    <main>
+
+        <h2>Botões com Clip-Path</h2>
+
+        <p>
+            O clip-path permite criar diferentes formatos
+            para os elementos utilizando CSS.
+        </p>
+
+        <div class="botoes">
+
+            <button class="botao-circulo">
+                Círculo
+            </button>
+
+            <button class="botao-triangulo">
+                Triângulo
+            </button>
+
+            <button class="botao-hexagono">
+                Hexágono
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Intensivo de Front-end 05</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Efeito de Sombra</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #c9e8f5;
+            padding: 25px;
+            text-align: center;
+            color: #31586b;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        main h2 {
+            text-align: center;
+            color: #31586b;
+        }
+
+        .descricao {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 10px;
+
+            /* efeito de sombra */
+            box-shadow: 0 4px 12px #cbdde5;
+
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #31586b;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .destaque {
+            background-color: #e1f3fa;
+
+            box-shadow: 0 6px 16px #b8d6e2;
+        }
+
+        footer {
+            margin-top: 50px;
+            background-color: #c9e8f5;
+            color: #31586b;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Estilização com CSS</h1>
+    </header>
+
+    <main>
+
+        <h2>Efeito de Sombra</h2>
+
+        <p class="descricao">
+            O box-shadow pode ser utilizado para criar profundidade
+            nos elementos de uma página.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>
+                    Responsável pela estrutura
+                    da página.
+                </p>
+            </div>
+
+            <div class="card destaque">
+                <h3>CSS</h3>
+                <p>
+                    Utilizado para estilizar
+                    os elementos.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>
+                    Adiciona interatividade
+                    ao projeto.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Intensivo de Front-end 05</p>
+    </footer>
+
+</body>
+</html>

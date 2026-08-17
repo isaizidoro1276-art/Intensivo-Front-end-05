@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Botão Animado</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #c9e8f5;
+            padding: 20px;
+            text-align: center;
+            color: #31586b;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 70vh;
+            padding: 20px;
+        }
+
+        .caixa {
+            background-color: white;
+            width: 400px;
+            padding: 35px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 7px #d3e5ed;
+        }
+
+        .caixa h2 {
+            color: #31586b;
+        }
+
+        .caixa p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .botao {
+            background-color: #9fd3e5;
+            color: #31586b;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+
+            animation: destaque 2s infinite;
+        }
+
+        .botao:hover {
+            background-color: #76bdd5;
+            color: white;
+        }
+
+        @keyframes destaque {
+
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.08);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+
+        }
+
+        footer {
+            background-color: #c9e8f5;
+            color: #31586b;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Estilização com CSS</h1>
+    </header>
+
+    <main>
+
+        <div class="caixa">
+
+            <h2>Botão Animado</h2>
+
+            <p>
+                Este botão utiliza a propriedade
+                <strong>@keyframes</strong> para criar uma animação.
+            </p>
+
+            <button class="botao">
+                Clique aqui
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Intensivo de Front-end 05</p>
+    </footer>
+
+</body>
+</html>
